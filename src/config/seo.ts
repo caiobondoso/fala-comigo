@@ -1,0 +1,1 @@
+export const seo = { title: 'Fala Comigo — Kit de Comunicação Inclusiva CAA + Libras', description: '320 cards pictográficos para imprimir, apostila prática, pranchas prontas e alfabeto manual em Libras.', canonical: '', ogTitle: 'Fala Comigo', ogDescription: 'Comunicação inclusiva para imprimir em casa.', ogImage: '/images/hero-mockup.webp', robots: 'noindex,nofollow' }
